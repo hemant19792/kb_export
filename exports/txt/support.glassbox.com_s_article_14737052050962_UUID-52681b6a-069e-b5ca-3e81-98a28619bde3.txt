@@ -1,0 +1,3 @@
+The Mobile SDK requires connectivity to the Glassbox server to transmit recorded data.
+
+When remote server connectivity is lost, the Mobile SDK will store data (encrypted) on the device using the iOS or Android database. The data is sent to the Glassbox server when connectivity is restored.

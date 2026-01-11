@@ -1,0 +1,47 @@
+Overview
+
+The Glassbox Mobile SDK allows Glassbox to record all required data from your users' sessions in your mobile applications. The data collected is used to populate Glassbox customer experience analytics dashboards and to generate authentic replays of every recorded session.
+
+Data collected includes:
+
+App content (screens, images, etc.)
+
+User activity (swipes, taps, field entries, etc.)
+
+Device info (model, OS, resource utilization, performance, etc.)
+
+User struggles
+
+Data for analytics
+
+Business flow and funnel conversions
+
+Errors
+
+Crashes
+
+Custom events for capturing organization data (e.g. membership level)
+
+API calls to allow monitoring of correlation between user clickstream and app activities
+
+In This Section
+
+The articles below present the capabilities of the SDK and other related information.
+
+Supported Platforms, Frameworks, and Operating Systems
+
+Performance and Resource Utilization
+
+Connectivity Requirements
+
+Mobile Sessions and Session Recording
+
+Recording Features
+
+Events Captured by the Mobile SDK
+
+Session Data Captured by the Mobile SDK
+
+Supported Customizations and Integrations
+
+Configuration Features

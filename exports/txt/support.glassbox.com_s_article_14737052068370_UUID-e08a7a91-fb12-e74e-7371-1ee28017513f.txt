@@ -1,0 +1,158 @@
+Overview
+
+This article lists the mobile events captured by the Mobile SDK. These events are all replayed in Session Replay. You can also filter lists of sessions and reports by these events.
+
+Learn more about Session Replay
+
+Events
+
+The table below lists many of the events captured by the Mobile SDK. They are indicated by the icons shown in Session Replay.
+
+Table: Mobile SDK Recorded Events
+
+Event Name
+
+	
+
+Event Icon
+
+	
+
+Description
+
+Alert
+
+	
+	
+
+The app called the alert function.
+
+Crash
+
+	
+	
+
+An app crashed.
+
+Custom
+
+	
+	
+
+A Glassbox Custom Event was triggered by the application and reported a string. The Event name in the Activity Tree is the Custom Event Name provided by the app code.
+
+For information about Mobile Custom Events, see Step 4: Enrich Mobile Session Data with Custom Events.
+
+Custom Map
+
+	
+	
+
+A Glassbox Custom Event was triggered by the application and reported a map. The Event name in the Activity Tree is the Custom Event Name provided by the app code.
+
+For information about Mobile Custom Events, see Step 4: Enrich Mobile Session Data with Custom Events.
+
+Exception
+
+	
+	
+
+The app threw an exception.
+
+Long Press
+
+	
+	
+
+The user pressed a button on the screen for a long period of time.
+
+Navigate Back
+
+	
+	
+
+The user navigated back to the previous screen.
+
+Page Unload
+
+	
+	
+
+The page unloaded.
+
+Raw Capture
+
+	
+	
+
+An Ajax hit occurred.
+
+Recording Paused
+
+	
+	
+
+The JavaScript Detector recording of the session was paused.
+
+Set Text
+
+	
+	
+
+The user changed an input field (for example, a text field or drop-down list).
+
+Swipe Down
+
+	
+	
+
+The user swiped down on the screen.
+
+Swipe Left
+
+	
+	
+
+The user swiped to the left on the screen.
+
+Swipe Right
+
+	
+	
+
+The user swiped to the right on the screen.
+
+Swipe Up
+
+	
+	
+
+The user swiped up on the screen.
+
+Tap
+
+	
+	
+
+The user tapped a button on the screen.
+
+Tilt
+
+	
+	
+
+The user tiled the mobile device.
+
+Zoom In
+
+	
+	
+
+The user zoomed in.
+
+Zoom Out
+
+	
+	
+
+The user zoomed out.

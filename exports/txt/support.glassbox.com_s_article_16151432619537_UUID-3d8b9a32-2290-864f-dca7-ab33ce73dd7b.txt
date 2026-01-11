@@ -1,0 +1,175 @@
+Overview
+
+The Mobile SDK offers a range of basic and advanced recording features.
+
+This article lists and describes those features.
+
+Basic Recording Features
+
+The Mobile SDK supports the following recording features without any special configuration or setup.
+
+Session Replay
+
+The Mobile SDK records all data required by Glassbox to produce an authentic video replay of the user's session.
+
+Note: For Capacitor and Cordova, session replay is only available for webviews.
+
+Analytics
+
+The Mobile SDK records all data required to populate the Mobilebox module in the Glassbox console.
+
+Mobilebox is a one-stop-shop for everything mobile, including performance, availability, user experience, and business analytics. Mobilebox allows you to track and correlate user behavior and struggles to business outcomes.
+
+Learn more about Mobilebox
+
+Note: Analytics is not supported for Capacitor and Cordova (and Ionic). For Flutter, most engagements and struggles are supported.
+
+Crash Analytics
+
+The Mobile SDK records all data required by Glassbox to populate the Crash Analytics report (included in the Mobilebox module) which provides insight into the frequency and nature of application crashes.
+
+Note: For Capacitor and Cordova (and Ionic), the crash is captured but not the native metrics (screen or activity) because the crash occurs within the webview.
+
+Advanced Recording Features
+
+The recording features listed below require some configuration and setup.
+
+Sensitive Data Masking
+
+To prevent the capture of users' sensitive data, the SDK offers data masking functionality. Masking can be implemented at the code level using the Mobile SDK API (see Step 3: Mask Sensitive Data from the Codebase) or, if you have a Glassbox Professional Services agreement, using the Mobile Remote Configuration (contact your Glassbox Professional Services Engineer or Customer Success Manager).
+
+By default, all input fields are masked. Input field data is not sent to the Glassbox server unless you configure the Mobile SDK to unmask specific input fields.
+
+Data masking is available at both the screen level and the view level.
+
+Note: For Capacitor and Cordova (and Ionic), masking support is as for web masking.
+
+Automatic Screen and Element Detection
+
+The Glassbox Mobile SDK automatically detects screens and elements in native Android apps, iOS native apps, and most frameworks. In some frameworks, screen detection is implemented in the codebase using Mobile SDK plugin API functions and detection may be limited.
+
+Table: Automatic Detection per Platform or Framework
+
+Platform or Framework
+
+	
+
+Screen Names
+
+	
+
+Element Names
+
+Android (native)
+
+	
+
+Yes
+
+	
+
+Yes
+
+iOS (native)
+
+	
+
+Yes
+
+	
+
+Yes
+
+iOS SwiftUI
+
+	
+
+No (the developer must code a call to an API)
+
+	
+
+Textual elements (non-textual elements are supported via the API)
+
+Capacitor
+
+	
+
+The same capabilities as web tagging
+
+	
+
+The same capabilities as web tagging
+
+Cordova and Ionic
+
+	
+
+The same capabilities as web tagging
+
+	
+
+The same capabilities as web tagging
+
+Flutter
+
+	
+
+Yes when integrating with the Glassbox Flutter Plugin navigationObserver
+
+	
+
+No (in page activities, element names are not captured)
+
+Jetpack Compose
+
+	
+
+No (the developer may need to code a call to an API)
+
+	
+
+Yes
+
+React Native
+
+	
+
+Yes when integrating with the Glassbox React Native Plugin trackNavigation
+
+	
+
+Yes
+
+.NET MAUI
+
+	
+
+Yes
+
+	
+
+Yes
+
+Xamarin
+
+	
+
+Yes
+
+	
+
+Yes
+
+NativeScript
+
+	
+
+Yes
+
+	
+
+Yes
+
+Hybrid Apps
+
+When the Mobile SDK is configured for hybrid apps, web content in WebViews will be recorded in the same session as the mobile content.

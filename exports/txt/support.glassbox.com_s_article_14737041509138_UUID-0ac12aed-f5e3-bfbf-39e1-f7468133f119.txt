@@ -1,0 +1,755 @@
+Overview
+
+This article lists all measurements captured by the Mobile SDK, as well all dimensions that can be used for filtering and groups in reports.
+
+Measurements
+
+The table below lists all mobile measurements you can use in the reports you create.
+
+Learn more about Reports
+
+Table: Mobile Measurements for Reports
+
+ 
+
+Measurement
+
+	
+
+Description
+
+	
+
+Raw Data or Optimized
+
+Attributes (Numeric)
+
+	
+
+Any attribute of type Numeric defined in the Management area can be used as a measurement.
+
+When defining a report widget, numeric attributes are listed at the end of the Measurements list.
+
+	
+
+Raw
+
+Count
+
+	
+
+The number of events reported - such as taps, swipes, requests, etc.
+
+When using Count, it is often important to specify an Interaction Type (Tap, Swipe, Tilt, etc.) because there may be many interaction events per element.
+
+Note: This does not include network requests, which is measured by the HTTP requests measurement.
+	
+
+Optimized
+
+CPU Usage
+
+	
+
+CPU usage.
+
+	
+
+Optimized
+
+Crashes
+
+	
+
+The number of crashes during the filtered timeframe.
+
+	
+
+Optimized
+
+Crashes on Launch
+
+	
+
+The number of crashes that occurred in the first 3 seconds after application launch.
+
+	
+
+Optimized
+
+Custom Struggle Score
+
+	
+
+The struggle score assigned to the session by Glassbox, calculated using an advanced machine learning algorithm based on all the struggles experienced and the custom weightings assigned in the Score Center to each struggle type for the various experience and technical struggle types.
+
+A struggle score of 0.00 indicates the absence of struggles while 1.00 indicates a high frequency of struggles.
+
+See Score Center.
+
+	
+
+Raw
+
+Devices
+
+	
+
+The number of unique devices used
+
+This measurement cannot be combined with the Sessions measurement, only with New Sessions.
+
+This measurement is available from the Mobile SDK version 6.6.28
+
+	
+
+Raw
+
+Dwell Time
+
+	
+
+The time that the user stayed on a page (Activity or View).
+
+	
+
+Optimized
+
+Experience Struggle Score
+
+	
+
+The struggle score assigned to the session by Glassbox, calculated using an advanced machine learning algorithm based on the experience struggles experienced and the custom weightings assigned in the Score Center to each experience struggle type.
+
+Experience struggle types include page reload struggles and dead click struggles, for example.
+
+A struggle score of 0.00 indicates the absence of struggles while 1.00 indicates a high frequency of struggles.
+
+See Score Center.
+
+	
+
+Raw
+
+Focus Time
+
+	
+
+The time the user focused on an input element. This is calculated from the time a UI element gains focus until it loses focus.
+
+	
+
+Optimized
+
+Free Memory
+
+	
+
+The amount of free memory during the session.
+
+	
+
+Optimized
+
+HTTP Errors
+
+	
+
+The number of HTTP responses with a status code of 400+.
+
+	
+
+Optimized
+
+HTTP Requests
+
+	
+
+The number of HTTP requests during the filtered timeframe.
+
+	
+
+Optimized
+
+Logged Errors
+
+	
+
+The number of errors that occurred during the filtered timeframe reported from the Android/iOS SDK using the reportError API.
+
+	
+
+Optimized
+
+New Installations
+
+	
+
+The number of new installations of the application during the filtered timeframe. This is determined by the Glassbox SDK - when the Glassbox SDK is installed for the first time, all users will be considered a new installation the first time they open the app. In addition, if the user uninstalls and reinstalls the application, both installations are counted.
+
+	
+
+Optimized
+
+New Sessions
+
+	
+
+This is an optimized measurement (aggregated and can display all data) that is measured on the first hit of a session.
+
+A Glassbox Session is initiated at the first event in a user's session and ends once the session is closed or times out. Each individual user may have multiple sessions per day.
+
+Note: This does not mean new visitors or first-time users, however, they will also be included.
+
+For a detailed explanation see Sessions vs New Sessions.
+
+	
+
+Optimized
+
+Render Time
+
+	
+
+The amount of time for the page to render - the screen paint time, not including the network time. This is calculated per Android Activity or iOS UIViewController by sampling the Activity/UiViewController lifecycle events.
+
+	
+
+Optimized
+
+Request Size
+
+	
+
+The size of the request payload. This is determined by the SDK by calculating the number of bytes in the request payload. (bytes)
+
+	
+
+Optimized
+
+Response Size
+
+	
+
+The size of the response payload. This is determined by the SDK by calculating the number of bytes in the request payload. (bytes)
+
+	
+
+Optimized
+
+Response Time
+
+	
+
+The amount of time taken for the response from the server.
+
+	
+
+Optimized
+
+Rooted or Jailbroken
+
+	
+ 
+
+Indicates whether the device was rooted (Android) or jailbroken (iOS).
+
+Note:
+
+Rooting and jailbreaking are processes that allow users to gain elevated privileges on their mobile devices. This means they can access and modify system files and settings that are usually restricted.
+
+On an Android device, rooted indicates superuser or administrative access to the operating system was gained.
+
+On an iOS device, jailbroken indicates the limitations imposed by Apple were removed.
+
+The Mobile SDK determines whether a device is rooted or jailbroken by checking various software on the device and other parameters.
+
+	
+
+Optimized
+
+Sessions
+
+	
+
+This is a raw measurement (not aggregated and can display 8 days of data at a time) that is measured with every hit in a session.
+
+A Glassbox Session is initiated at the first event in a user's session and ends once the session is closed or times out. Each individual user may have multiple sessions per day.
+
+For a detailed explanation see Sessions vs New Sessions.
+
+	
+
+Raw
+
+Slow Request
+
+	
+
+The number of slow requests.
+
+The default is 4 seconds.
+
+	
+
+Optimized
+
+Struggles
+
+	
+
+The number of struggles that occurred during the filtered timeframe. For example, if a user experienced 5 struggles in a session, this will add 5 to the total.
+
+For more information on Struggles, see Struggles.
+
+	
+
+Optimized
+
+Struggle Score
+
+	
+
+The struggle score over the filtered timeframe.
+
+For more information on Struggles, see Struggles.
+
+	
+
+Raw
+
+Technical Struggle Score
+
+	
+
+The struggle score assigned to the session by Glassbox, calculated using an advanced machine learning algorithm based on the technical struggles experienced and the custom weightings assigned in the Score Center to each technical struggle type.
+
+Technical struggle types include AJAX error struggles and JavaScript errors, for example. A struggle score of 0.00 indicates the absence of struggles while 1.00 indicates a high frequency of struggles.
+
+See Score Center.
+
+	
+
+Raw
+
+Total Memory
+
+	
+
+The total device memory used.
+
+	
+
+Optimized
+
+Used Memory
+
+	
+
+The amount of memory used during the session.
+
+	
+
+Optimized
+
+User Events
+
+	
+
+The number of gestures that occurred during the filtered timeframe.
+
+	
+
+Optimized
+
+Version Upgrades
+
+	
+
+The number of application upgrades during the filtered timeframe. This is determined by checking if the application version has changed.
+
+	
+
+Optimized
+
+Very Slow Requests
+
+	
+
+The number of very slow server time hits.
+
+The default is 8 seconds.
+
+	
+
+Optimized
+
+Views Loaded
+
+	
+
+The count of screens that were visited.
+
+The measurement works in widgets, not filters.
+
+	
+
+Optimized
+
+Group By and Filter Dimensions
+
+The following table lists available dimensions that you can use to group or filter the reports you create.
+
+Learn more about Reports
+
+Table: Mobile Group By and Filter Dimensions
+
+Dimension
+
+	
+
+Definition
+
+Application Name
+
+	
+
+The name of the Glassbox-enabled application.
+
+Note: This dimension is not available as a report filter.
+
+Application Version
+
+	
+
+Mobile App version.
+
+Application View
+
+	
+
+Mobile application view, such as Activities in Android and UIViewController in iOS.
+
+Attribute
+
+	
+
+Pre-defined attributes as configured in GB
+
+Key: name of the attribute
+
+Value: expected values
+
+Bot Reason
+
+	
+
+The rule by which Glassbox identified the session as a bot session.
+
+Values include:
+
+UserAgent: The UserAgent header was missing, invalid or is a known bot\crawler (for example a search engine).
+
+UserAgentPattern: The bot was matched to a pattern configured in a system property.
+
+Glassbox identifies sessions conducted by bots by detecting:
+
+Invalid timing
+
+No mouse enter
+
+No mouse moves between distant clicks
+
+Non human mouse actions
+
+Unknown
+
+Untrusted events
+
+Bot Type
+
+	
+
+Type of Bot according to the user-agent header (“Search Engine”, "Monitoring", “Imposter”, "Proxy", etc.)
+
+Class Name
+
+	
+
+The Class of the element in the application that received the interaction.
+
+Client IP
+
+	
+
+The IP Address of the client as detected from the user-agent header
+
+Component ID
+
+	
+
+The ID of the element in the app.
+
+Connection
+
+	
+
+Mobile Device Connection type, including Mobile, Wifi, Offline (the app was executed while offline and offline reporting is configured (Enable Start if the Device is Offline), and Ethernet
+
+Learn about API Start Configurations
+
+A session's Connection type is based on the connection method used at the beginning of the session. For example, if the device is connected by a mobile connection when the session starts, even if the device later transfers to a wi-fi connection while the session is still active, the session's Connection type will be reflected as Mobile.
+
+Core
+
+	
+
+Type of processor used by the device.
+
+Country
+
+	
+
+According to IP address geolocation
+
+Crashed on Launch
+
+	
+
+If the application crashed upon launching in the first 3 seconds - Yes/No values.
+
+Note: This dimension is not available as a widget group by.
+
+Crash Message
+
+	
+
+The actual crash message.
+
+Crash Stack Trace
+
+	
+
+The crash stack trace.
+
+Crash Type
+
+	
+
+The type of crash recorded.
+
+Custom Event (Mobile)
+
+	
+
+Named Custom Events as triggered by the mobile app.
+
+Custom Event Parameter
+
+	
+
+Values of a Custom Event.
+
+Note: This dimension is not available as a widget group by.
+
+Custom ID
+
+	
+
+Pre-defined events as configured in the Management console.
+
+Custom Log
+
+	
+
+The value recorded by a custom log.
+
+Note: This dimension is not available as a report filter.
+
+Description
+
+	
+
+An element's automatically assigned name.
+
+Developer Tools Opened
+
+	
+
+Developer tools were opened on the user’s browser (Yes/No value).
+
+Device
+	
+
+Device Model
+
+	
+
+Mobile Device Model.
+
+Engine ID
+
+	
+
+Id of the Clingine instance (example: “clingine_a01_7412300012286”).
+
+Flows
+	
+
+Glassbox Session ID
+
+	
+
+The unique session ID generated by the Glassbox JS
+
+Note: This dimension is not available as a widget group by.
+
+HTTP Header
+
+	
+
+Request or Response Header.
+
+Note: This dimension is not available as a widget group by.
+
+Input
+
+	
+
+The value of the Input element in the application that received the interaction.
+
+ISP
+
+	
+
+Internet Service Provider for the session
+
+Mobile App
+	
+
+New Installation
+
+	
+
+If the session originated from a new installation of the application - Yes/No values.
+
+Note: This dimension is not available as a widget group by.
+
+OS Type
+
+	
+
+Mobile Device Operating System.
+
+OS Version
+
+	
+
+Mobile Device OS Version.
+
+Page Struggle Rank
+
+	
+
+Calculated frequency of Struggle for this page; values are Average, Good, Excellent, etc.
+
+NOTE: only works in “Session” scope
+
+Probe ID
+
+	
+
+Id of the Cligate instance (example: “cligate_g01_7468124209196”).
+
+Region/State
+
+	
+
+According to IP address geolocation
+
+Request
+	
+
+Response Status Code
+
+	
+
+HTTP Response Status code. Server-side only, unless Client is Client is enabled.
+
+Rooted or Jailbroken
+
+	
+
+If the device is Rooted or Jailbroken, Yes/No values.
+
+Note: This dimension is not available as a widget group by.
+
+Struggle Rank
+
+	
+
+Calculated frequency of Struggle with this element.
+
+Struggle Type
+
+	
+
+Type of Struggle encounter (“Rage Clicks”, “Slow UI Load Time”, etc.).
+
+UI Content
+
+	
+
+Textual content displayed on the screen.
+
+Note: This dimension is not available as a report filter.
+
+UI Element Path
+
+	
+
+Tree structure for the interacted element
+
+User Action
+
+	
+
+The type of user action in the mobile app (Click, Swipe, Zoom, etc.).
+
+User ID
+
+	
+
+The user ID as defined in the “username” attribute in GB
+
+Note: This dimension is not available as a widget group by.
+
+Version Updated
+
+	
+
+If the session originated from an updated version of the application - Yes/No values.
+
+Note: This dimension is not available as a widget group by.
+
+View Struggle Rank
+
+	
+
+Calculated frequency of Struggle for this view; values are Average, Good, Excellent, etc.
+
+NOTE: only works in “Session” scope
+
+Visual Name
+
+	
+
+The display name of the element interacted with in the application.
+
+Note
+
+To search for a phrase that includes spaces, wrap the phrase in quotation marks.
+
+For example:
+
+"Your shopping cart is full"

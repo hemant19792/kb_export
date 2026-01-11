@@ -1,0 +1,75 @@
+Overview
+
+The Mobile SDK supports several customizations and integrations.
+
+This article lists the customizations and integrations available for the supported platforms and frameworks.
+
+Other Mobile SDK behaviors are customizable using the Mobile SDK Remote Configuration. See here.
+
+Note: While the Mobile SDK does not integrate with products such as OneTrust, it does provide customizations such as opting out of session capture.
+
+Customizations for Most Platforms & Frameworks
+
+Customizations available for most platforms and frameworks are listed below.
+
+Controlling Screen Detection
+
+Crash Reporting Symbolicatation/De-obfuscation
+
+Firebase Crashlytics Integration
+
+Opt-out and Opt-in of Session Capture
+
+Reporting Errors Using Custom Logs
+
+Role-Based View Encryption and Masking
+
+How to Create Session Links
+
+Android Customizations
+
+Customizations available for Android are listed below.
+
+Capturing Network Calls Using OkHttp
+
+ProGuard Obfuscation for Android Apps
+
+Overriding Tags Names in Android Apps
+
+iOS & iOS SwiftUI Customizations
+
+Customizations available for iOS and iOS SwiftUI are listed below.
+
+iOS Third-Party PDF Software
+
+Adding the iOS OpenGL Extension
+
+Single Sessions for iOS Device Handoffs
+
+Assign a Visual Name to a View in iOS SwiftUI
+
+Flutter Customization
+
+Customization available for Flutter is listed below.
+
+How to Implement the Glassbox Flutter Native Dio Adapter
+
+React Native Customizations
+
+Customizations available for React Native are listed below.
+
+Tracking React.Component Performance Metrics
+
+React Native Plugin and Upgrading React Native to v0.60
+
+Corodova & Ionic Customizations
+
+Customizations available for Cordova and Ionic are listed below.
+
+Cordova App Delayed Recording
+
+Cordova Hybrid Apps
+
+Capacitor Customization
+
+Customize the Mobile SDK for Capacitor apps by using a remote JavaScript Detector.

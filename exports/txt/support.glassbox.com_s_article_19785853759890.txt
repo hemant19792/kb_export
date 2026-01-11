@@ -1,0 +1,82 @@
+Overview
+
+The Mobile SDK records sessions from mobile devices.
+
+This article provides basic information about sessions and session recording.
+
+The article also explains the conditions and factors that affect recording and replay.
+
+Need To Know
+What is a Mobile Session?
+
+A session in Glassbox is a stream of activity and content captured from a website or mobile app that is reported to the Glassbox server. The activity and content can be used to reconstruct a replay of everything that happened during a user’s visit to a website or mobile app. The session data captured can be used in the Glassbox modules to investigate and analyze the user experience and technical issues that occurred during the session.
+
+Learn more about sessions
+
+What Percentage of Mobile Sessions are Recorded?
+
+By default, all mobile sessions are recorded.
+
+The Mobile SDK Remote Configuration allows you to control the percentage.
+
+See the deviceMonitorSessionRatio configuration in Mobile SDK Remote Configuration.
+
+When are Mobile Sessions Not Recorded?
+
+Mobile sessions may not be recorded under certain circumstances.
+
+The most likely reasons a mobile session is not recorded include:
+
+The Glassbox Mobile SDK is configured to record a percentage of sessions only.
+
+When you look for a session in the Glassbox console, you may not find it because it may not have been selected for recording.
+
+See What Percentage of Mobile Sessions are Recorded?
+
+The user opted out of the session recording.
+
+See Opt-out and Opt-in of Session Capture.
+
+Very old devices may have old operating system versions that are not supported by the Mobile SDK.
+
+This is rare because the Mobile SDK minimum support for Android is API level 16 and for iOS is iOS 13.
+
+Fewer than 1% of devices do not meet than the Mobile SDK minimum supported versions.
+
+A filtering rule excluded the device, for example, a filtering rule was set not to record sessions on a device from a specific manufacturer.
+See filteringRules in Mobile SDK Remote Configuration.
+
+The Mobile SDK may have attempted to connect to Glassbox 7 without a CUID or with an invalid CUID.
+
+The Mobile SDK may have attempted to start with an invalid app ID (i.e., the app ID does not match the app ID in Glassbox) or an invalid report URL.
+
+A certificate or SSL pinning was added and an invalid path to the certificate was specified.
+
+The customer added a local configuration with an invalid JSON.
+
+The app has a bundle name or version that is sent by the user agent and found to be invalid (i.e., the server checked the bundle name and rejected it).
+
+In rare cases, the remote configuration has an issue and the Mobile SDK cannot parse the JSON delivered from the server.
+
+What Other Issues Affect Mobile Session Recording?
+
+Other rarely occurring issues may affect mobile session recording. These issues include:
+
+If the Mobile SDK is transmitting data and the mobile device shuts down, a portion of that data may be lost. For example, if data that was captured during 10 seconds of a session is being transmitted, and the mobile device shuts down after only 5 seconds of that session data was transmitted, the other 5 seconds of that session data may be lost.
+Network communication issues occur and packets are lost
+
+High CPU and memory load could cause the Mobile SDK to pause or stop recording to prevent performance degradation.
+
+Although the replay may not be available, the Mobile SDK will continue to capture and report analytics data.
+
+When Are Recorded Mobile Sessions Non-Playable?
+
+In some cases, mobile sessions that were recorded cannot be replayed but session data is available for analysis. Some possible reasons include:
+
+The session had no hits and there is nothing to replay.
+
+The session immediately crashed.
+
+No useful data could be extracted for replay, for example, the session does not have images, only analytic data. In Session Replay, the Activity Tree is displayed with events but the replay timeline will not show a replay.
+
+An incorrect encryption key was attached to the session and the server cannot decrypt the session.

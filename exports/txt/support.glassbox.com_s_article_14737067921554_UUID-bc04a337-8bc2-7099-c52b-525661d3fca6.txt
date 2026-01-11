@@ -1,0 +1,3 @@
+The Glassbox Mobile SDK configuration is a server-side JSON file that is fetched immediately after the Mobile SDK starts a new session. It exposes a set of parameters that control Mobile SDK behaviors and their defaults.
+
+Because the configurations are stored centrally on the server, they can be updated without any need to update your mobile application itself.

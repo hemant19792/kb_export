@@ -1,0 +1,579 @@
+Overview
+
+The Mobile SDK supports a rich selection of platforms and frameworks.
+
+This article indicates which platforms and frameworks are supported. It also lists the Glassbox Mobile SDK versions required to support each mobile operating system. Finally, the article explains how Glassbox Mobile SDK versioning works.
+
+Important:
+
+Glassbox recommends using the latest version of the Mobile SDK.
+
+Each release includes all framework plugins, and installation steps for each plugin are provided in the related articles, see Overview of Step 1 (Install the Mobile SDK).
+
+Supported Platforms and Frameworks
+
+The supported platforms and frameworks are listed in the table below. The minimum and maximum supported versions of each are also indicated.
+
+Important
+
+Glassbox support for Android and iOS versions depends on Google and Apple timelines. We aim to support new Android or iOS versions within approximately a week of their official release.
+
+Glassbox understands that our customers need time for testing and setup before releasing their app versions. To accommodate this, we offer an early developer build based on the latest non-stable Google and Apple O/S versions.
+
+Important: The early developer build is for testing purposes only. If you want to get this build, you must approve our terms and agree that this build will not be used in a production environment. This build is not supported and support tickets cannot be created for it.
+
+Contact your Glassbox Account Manager or Professional Services Engineer for more details and the early developer build.
+
+ 
+
+Table: Supported Platforms and Frameworks
+
+Glassbox Mobile SDK/Plugin
+
+	
+
+Minimum Supported OS Version
+
+	
+
+Maximum Supported OS Version
+
+	
+
+Additional Information
+
+Glassbox Android SDK
+
+	
+
+Android 7 - API level 24
+
+	
+
+Android 16 - API level 36
+
+	
+
+The Glassbox Android SDK supports Java 8.
+
+It supports integration starting from Android API level 19 and compiles successfully. Sessions are only recorded on devices with Android API level 24 or higher.
+
+Glassbox Jetpack Compose Plugin
+
+	
+
+Android 7 - API level 24
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone)
+
+	
+
+The Glassbox  Jetpack Plugin combines the Glassbox Mobile SDK and its Jetpack Compose extension.
+
+The Glassbox Jetpack Plugin supports Java 8.
+
+It supports integration starting from Android API level 21 and compiles successfully. Sessions are only recorded on devices with Android API level 24 or higher.
+
+Important: If you are using Jetpack Compose 1.10.x, you must use the Mobile SDK version 7.3230.0 or higher.
+
+Glassbox iOS SDK
+
+	
+
+iOS 13 (iPhone, iPad)
+
+	
+
+iOS 26 (iPhone, iPad)
+
+	
+
+The Glassbox iOS SDK does not support the following:
+
+Mac Catalyst
+
+Apple Watch
+
+iOS extensions
+
+The Glassbox iOS SDK supports the Apple privacy manifest
+
+It supports integration starting from iOS 12.4 and compiles successfully. Sessions are only recorded on devices with iOS 13 or higher.
+
+Glassbox iOS SwiftUI SDK
+
+	
+
+iOS 13 (iPhone, iPad)
+
+	
+
+iOS 26 (iPhone, iPad)
+
+	
+
+The Glassbox iOS SwiftUI SDK is designed for iOS apps that use SwiftUI.
+
+The Glassbox iOS SwiftUI SDK supports the Apple privacy manifest
+
+If you install the Glassbox iOS SwiftUI SDK, the Glassbox iOS SDK is not required.
+
+Glassbox React Native Plugin
+
+	
+
+Android 7 - API level 24
+
+iOS 13
+
+	
+
+Android 16 - API level 36
+
+iOS 26
+
+	
+
+The Glassbox React Native Plugin combines the Glassbox Mobile SDK and its React Native extension
+
+React Native 4 and above are support
+
+Glassbox recommends React native 6 and above
+
+The Glassbox React Native Plugin supports:
+
+Java 8
+
+React Native version 0.76 architecture (with Fabric) from the Mobile SDK version 7.1142.0
+
+In Android:
+
+The Glassbox React Native Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox React Native Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+Glassbox Flutter Plugin
+
+	
+
+Android 7 -  API level 24
+
+iOS 13 (iPhone, iPad)
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone, iPad)
+
+	
+
+The Glassbox Flutter Plugin combines the Glassbox Mobile SDK and its Flutter extension
+
+The Glassbox Flutter Plugin requires the following:
+
+Flutter version 2.10.0 and above
+
+Dart version 2.15.0 and above
+
+In Android:
+
+The Glassbox Flutter Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox Flutter Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+Glassbox Xamarin Plugin
+
+	
+
+Android 7 -  API level 24
+
+iOS 13 (iPhone, iPad)
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone)
+
+	
+
+The Glassbox Xamarin Plugin combines the Glassbox Mobile SDK and its Xamarin extension
+
+The Glassbox  Xamarin Plugin supports Java 8.
+
+In Android:
+
+The Glassbox Xamarin Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox Xamarin Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+Note: 
+
+Microsoft ended support for Xamarin on May 1, 2024.
+
+If you are not planning to update your Xamarin app, the Glassbox Xamarin Plugin will continue to work as expected for existing apps.
+
+If you are updating your app or developing a new one, Glassbox recommends considering .NET MAUI and our Glassbox .NET MAUI Plugin.
+
+Glassbox Cordova and Ionic Plugin
+
+	
+
+Android 7 -  API level 24
+
+iOS 13 (iPhone, iPad)
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone)
+
+	
+
+The Glassbox Cordova and Ionic Plugin combines the Glassbox Mobile SDK and its Cordova and Ionic extension
+
+The Glassbox Cordova and Ionic Plugin supports Ionic up to version 7.
+
+The Glassbox  Cordova and Ionic Plugin supports Java 8.
+
+In Android:
+
+The Glassbox Cordova and Ionic Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox Cordova and Ionic Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+Glassbox Capacitor Plugin
+
+	
+
+Android 7 -  API level 24
+
+iOS 13 (iPhone, iPad)
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone)
+
+	
+
+The Glassbox Capacitor Plugin combines the Glassbox Mobile SDK and its Capacitor extension
+
+The Glassbox Capacitor Plugin supports Java 8.
+
+In Android:
+
+The Glassbox Capacitor Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox Capacitor Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+Glassbox .NET MAUI Plugin
+
+	
+
+Android 7 -  API level 24
+
+iOS 13 (iPhone, iPad)
+
+	
+
+Android 16 - API level 36
+
+iOS 26 (iPhone)
+
+	
+
+The Glassbox .NET MAUI Plugin supports .NET 8.0 and .NET 9.0.
+
+In Android:
+
+The Glassbox .NET MAUI Plugin supports integration starting from Android API level 19 and compiles successfully.
+
+Sessions are only recorded on devices with Android API level 24 or higher.
+
+In iOS:
+
+The Glassbox .NET MAUI Plugin supports integration starting from iOS 12.4 and compiles successfully.
+
+Sessions are only recorded on devices with iOS 13 or higher.
+
+SDK and OS Version Capability
+
+New Mobile SDK versions are published frequently to provide new functionality and to support new OS versions.
+
+The sections below list the minimum SDK version required to support each supported OS version.
+
+Android Versions and Minimum Android SDK Required
+
+For each Android version listed in the table below, the minimum Mobile SDK version required is shown.
+
+Table: Android Versions and Minimum Android SDK Required
+
+Android Version
+
+	
+
+Minimum Mobile SDK Version Required
+
+16 - API level 36
+
+	
+
+7.2206.0
+
+15 - API level 35
+
+	
+
+7.2164.0
+
+14 - API level 34
+
+	
+
+6.690.0
+
+13 - API level 33
+
+	
+
+6.6.60
+
+12 - API level 31
+
+	
+
+6.5.52
+
+11 - API level 30
+
+	
+
+6.3.106
+
+10 - API level 29
+
+	
+
+6.3.72
+
+9 - API level 28
+
+	
+
+All released Mobile SDKs
+
+iOS Versions and Minimum iOS SDK Required
+
+For each iOS version listed in the table below, the minimum Mobile SDK version required is shown.
+
+Table: iOS Versions and Minimum iOS SDK Required
+
+iOS Version
+
+	
+
+Minimum Mobile SDK Version Required
+
+26
+
+	
+
+7.2200.0
+
+18
+
+	
+
+7.2170.0
+
+17
+
+	
+
+6.692.0
+
+16
+
+	
+
+6.664.0
+
+15
+
+	
+
+6.5.54
+
+14
+
+	
+
+6.3.106
+
+13
+
+	
+
+6.3.72
+
+12
+
+	
+
+All released Mobile SDK versions
+
+iOS Versions and Minimum by iOS SwiftUI SDK Required
+
+For each iOS version listed in the table below, the minimum Glassbox iOS SwiftUI version required is shown.
+
+Table: iOS Versions and Minimum Glassbox iOS SwiftUI SDK Required
+
+ 
+
+iOS Version
+
+	
+
+Minimum Glassbox iOS SwiftUI SDK Version Required
+
+26
+
+	
+
+7.2200.0
+
+18
+
+	
+
+7.2170.0
+
+17
+
+	
+
+6.692.0
+
+16
+
+	
+
+6.664.0
+
+13, 14, 15
+
+	
+
+6.6.48
+
+Note
+
+The Glassbox iOS SwiftUI SDK is for iOS apps that use the SwiftUI user interface toolkit.
+
+Mobile SDK and Glassbox Application Versions
+
+Mobile SDK versions 6 and 7 are compatible with the Glassbox Application versions 6 and 7.
+
+Note: The Glassbox Application version is shown in the Glassbox console Help menu as the Glassbox Client version.
+
+Mobile SDK and HarmonyOS
+
+The Mobile SDK supports certain versions of HarmonyOS, depending on their compatibility with Android:
+
+HarmonyOS:
+
+The Mobile SDK supports earlier versions of HarmonyOS because these are based on Android. On devices running these versions, the Mobile SDK will report the operating system as Android, and the Glassbox Console will show Android, not HarmonyOS. If you want to report that the operating system is HarmonyOS, use a custom event and define an attribute based on that custom event, see Step 4: Enrich Mobile Session Data with Custom Events and Attributes.
+
+The Mobile SDK does not support later versions of HarmonyOS that have moved away from Android compatibility.
+
+HarmonyOS NEXT:
+
+The Mobile SDK does not support HarmonyOS NEXT.
+
+Mobile SDK Version Numbering
+
+The Glassbox Mobile SDK versions use a number convention that changed starting with version 6.664.0.
+
+The new version number convention includes the same information as the previous number convention but in a different format. The numbers are explained below.
+
+Version 6.664.0 and higher
+
+The version number format for the Mobile SDK versions 6.664.0 and higher is shown below.
+
+<MajorVersion>.<MinorVersion><Revision>.<ServicePack>
+
+For example:
+
+Mobile SDK Version 7.1138.0 (This is a release version)
+
+Mobile SDK Version 7.1138.1 (This is Service Pack 1)
+
+Mobile SDK Version 6.694.0 (This is a release version)
+
+Mobile SDK Version 6.694.1 (This is Service Pack 1)
+
+Mobile SDK Version 6.694.2 (This is Service Pack 2)
+
+The last digit indicates whether the version is a service pack and, if it is a service pack, indicates the service pack number. If the last digit is 0 (zero), it is not a service pack. If the last digit is a number greater than 0 (zero), it is the service pack number.
+
+Version 6.6.62 and lower
+
+The version number format for the Mobile SDK release versions 6.6.62 and lower is shown below.
+
+<MajorVersion>.<MinorVersion>.<Revision>
+
+The format for service packs is shown below.
+
+<MajorVersion>.<MinorVersion>.<Revision> SP <ServicePack>
+
+For example:
+
+Mobile SDK Version 6.6.62 (This is a release version)
+
+Mobile SDK Version 6.6.62 SP 1 (This is Service Pack 1)
+
+Mobile SDK Version 6.6.62 SP 2 (This is a Service Pack 2)
+
+Version Tracking Impact
+
+If you track Mobile SDK versions, for example in a package log file that uses the Mobile SDK version number for checksums, the new version number will include the service pack number (for example, version 6.664.1 would be service pack 1) and different service packs will show as different versions (for example, version 6.664.2 would be service pack 2).
+
+The old version number would not include the service pack number (for example, version 6.6.62 SP 1 and version 6.6.62 SP 2 would both show as version 6.6.62).

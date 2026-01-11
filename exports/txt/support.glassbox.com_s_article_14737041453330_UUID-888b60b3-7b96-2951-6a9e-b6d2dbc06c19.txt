@@ -1,0 +1,43 @@
+Overview
+
+The Glassbox Mobile SDK has been engineered for the most minimal impact on app performance and resource utilization.
+
+Performance
+
+The Glassbox Mobile SDK has undergone rigorous testing and was designed to ensure minimal impact on application performance. Resource requirements are low for memory, computation, and upload bandwidth. The Mobile SDK is self-sufficient and is not reliant on any third parties.
+
+Resource Utilization
+
+The table below summarizes the resource utilization of the Mobile SDK.
+
+Table: Mobile SDK Resource Utilization
+
+Resource
+
+	
+
+Utilization
+
+CPU
+
+	
+
+The CPU impact when the Glassbox Mobile SDK is active is 1% - 5% CPU, depending upon the device resources.
+
+Memory
+
+	
+
+The Glassbox Mobile SDK uses constant memory allocation and allocates memory based on the device density (DPI). For low DPI devices (for example, Galaxy S3) the size of the memory we allocate is 500k. For high-density devices (for example, Nexus 6p) the size is about 1.2 - 1.7MB.
+
+These values can be reduced by 30% at the expense of screenshot image quality. The Mobile SDK is sensitive to the device resources and will stop using it when the device is short on resources. The Mobile SDK can continue and send analytics information which consumes minimal resources.
+
+Storage
+
+	
+
+By default, nothing is stored on the device except a configuration file for the Mobile SDK with technical data such as which level of screen recording is required. We provide an option to configure HA when remote server connectivity is lost that will store data (encrypted) on the device using iOS/Android DB.
+
+Stability
+
+In the rare event that the Mobile SDK is installed on a mobile device running a platform version that is not compatible with the Mobile SDK, the Mobile SDK will not cause the application to crash. However, the Mobile SDK will not function and will not start recording.
